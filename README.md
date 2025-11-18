@@ -1,0 +1,2 @@
+# HEX-SOFTWARE-INTERN
+UI/UX Intern Project
